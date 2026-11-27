@@ -3,7 +3,6 @@
 
 ## About Me
 
-  🎓   BSc. in Software Engineering <br/>
   💻   JavaScript | TypeScript | Go | Solidity | Ruby <br/>
   🛠   NodeJS | NestJS | Express | React | NextJS | Ruby on Rails <br/>
   🛢   MySQL | MongoDB | PostgeSQL <br/>
